@@ -6,15 +6,26 @@
 
 **Software · Automation · Networking**
 
-Building lightweight, self-hosted tools for network management and automation.
+Building secure, lightweight & self-hosted solutions.
+
+`DEVELOPMENT TEAM` · `MYANMAR` · `UTC +06:30`
 
 [![Website](https://img.shields.io/badge/WEBSITE-HCM-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hcmtech-ci.github.io/telegram_bot/)
 [![GitHub](https://img.shields.io/badge/GITHUB-HCM_TEAM-161b22?style=for-the-badge&logo=github)](https://github.com/hcmtech-ci)
-[![Contact](https://img.shields.io/badge/CONTACT-EMAIL-6366f1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hcmtech.mm@gmail.com)
+[![Profile](https://img.shields.io/badge/PROFILE-HCM-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hcmtech-ci)
 
 </div>
 
-## 01 · Technology stack
+## 01 · About HCM
+
+| Engineering focus | What we build |
+| :--- | :--- |
+| Software development | Lightweight backend services and management interfaces |
+| Network engineering | Self-hosted network management and 3X-UI integration |
+| Automation systems | Telegram workflows and operational tooling |
+| Security & infrastructure | Access controls, data protection and recovery workflows |
+
+## 02 · Technology stack
 
 <div align="center">
 
@@ -26,7 +37,7 @@ Building lightweight, self-hosted tools for network management and automation.
 
 </div>
 
-## 02 · Featured project
+## 03 · Featured project
 
 | HCM VPN Management | Development |
 |---|---|
@@ -37,7 +48,7 @@ Building lightweight, self-hosted tools for network management and automation.
 
 [Project repository](https://github.com/hcmtech-ci/telegram_bot) · [Documentation](https://github.com/hcmtech-ci/telegram_bot/tree/main/docs) · [Roadmap](https://github.com/hcmtech-ci/telegram_bot/blob/main/docs/development/ROADMAP.md)
 
-## 03 · GitHub analytics
+## 04 · GitHub analytics
 
 <div align="center">
 
@@ -50,11 +61,17 @@ Building lightweight, self-hosted tools for network management and automation.
 
 </div>
 
+<div align="center">
+
+<a href="https://github.com/hcmtech-ci"><img width="70%" src="https://streak-stats.demolab.com?user=hcmtech-ci&amp;theme=github-dark-blue&amp;border=164e63&amp;ring=22d3ee&amp;fire=22d3ee&amp;currStreakLabel=67e8f9" alt="GitHub contribution streak"></a>
+
+</div>
+
 Analytics cards use third-party services and may be cached or temporarily unavailable. Language statistics represent public repositories, not the complete private development stack.
 
 [View official GitHub contribution activity](https://github.com/hcmtech-ci#year-list)
 
-## 04 · Engineering focus
+## 05 · Engineering focus
 
 ```mermaid
 flowchart LR
@@ -73,6 +90,8 @@ flowchart LR
 ---
 
 <div align="center">
+
+[Website](https://hcmtech-ci.github.io/telegram_bot/) · [Projects](https://github.com/hcmtech-ci?tab=repositories) · [Documentation](https://github.com/hcmtech-ci/telegram_bot/tree/main/docs)
 
 **HCM TEAM** · Manage smarter. Connect better.
 
