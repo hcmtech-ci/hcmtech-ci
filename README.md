@@ -35,9 +35,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hcmtech-ci&amp;bg_color=0b1220&amp;color=94a3b8&amp;line=34d399&amp;point=22d3ee&amp;area=true&amp;area_color=065f46&amp;hide_border=false&amp;border_color=243447&amp;custom_title=Daily%20Contribution%20Trend" alt="Daily contribution trend line and area chart">
+<img width="640" src="https://github-readme-activity-graph.vercel.app/graph?username=hcmtech-ci&amp;bg_color=0b1220&amp;color=94a3b8&amp;line=34d399&amp;point=22d3ee&amp;area=true&amp;hide_border=true" alt="Daily contribution trend line and area chart">
 
-<img width="100%" src="https://streak-stats.demolab.com?user=hcmtech-ci&amp;background=0b1220&amp;border=243447&amp;ring=34d399&amp;fire=34d399&amp;currStreakLabel=22d3ee&amp;sideNums=f1f5f9&amp;currStreakNum=f1f5f9&amp;sideLabels=94a3b8&amp;dates=94a3b8" alt="Total contributions, current streak and longest streak">
+<img width="420" src="https://streak-stats.demolab.com?user=hcmtech-ci&amp;background=0b1220&amp;border=243447&amp;ring=34d399&amp;fire=34d399&amp;currStreakLabel=22d3ee&amp;sideNums=f1f5f9&amp;currStreakNum=f1f5f9&amp;sideLabels=94a3b8&amp;dates=94a3b8" alt="Total contributions, current streak and longest streak">
 
 </div>
 
