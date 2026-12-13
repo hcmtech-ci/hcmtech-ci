@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="HCM Team — Software, Automation, Networking">
+<img src="./assets/profile-banner.svg" width="760" alt="HCM Team — Software, Automation, Networking">
 
 [![Website](https://img.shields.io/badge/Website-HCM-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hcmtech-ci.github.io/telegram_bot/)
 [![Projects](https://img.shields.io/badge/Projects-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hcmtech-ci?tab=repositories)
@@ -12,57 +12,59 @@
 
 **Building lightweight, security-focused tools for network management and automation.**
 
-[Statistics](#-github-statistics) · [Activity](#-contribution-activity) · [About](#-about-hcm) · [Stack](#-technology-stack) · [Projects](#-featured-project)
+[Dashboard](#-development-dashboard) · [Activity](#-contribution-activity) · [About](#-about-hcm) · [Stack](#-technology-stack) · [Projects](#-featured-project)
 
 </div>
 
-## 📊 GitHub Statistics
+## 📊 Development Dashboard
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/hcmtech-ci?label=FOLLOWERS&style=for-the-badge&color=10b981)
-![Stars](https://img.shields.io/github/stars/hcmtech-ci/telegram_bot?label=PROJECT%20STARS&style=for-the-badge&color=22d3ee)
-![Forks](https://img.shields.io/github/forks/hcmtech-ci/telegram_bot?label=FORKS&style=for-the-badge&color=818cf8)
+![Followers](https://img.shields.io/github/followers/hcmtech-ci?label=Followers&style=flat-square&color=10b981)
+![Stars](https://img.shields.io/github/stars/hcmtech-ci/telegram_bot?label=Project%20stars&style=flat-square&color=22d3ee)
+![Forks](https://img.shields.io/github/forks/hcmtech-ci/telegram_bot?label=Project%20forks&style=flat-square&color=818cf8)
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=hcmtech-ci&amp;show_icons=true&amp;bg_color=0b1220&amp;title_color=34d399&amp;icon_color=22d3ee&amp;text_color=cbd5e1&amp;border_color=243447&amp;rank_icon=github" alt="GitHub statistics">
-<img width="48%" src="./assets/languages.svg" alt="Combined public and private repository language statistics">
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<b>01 · Account overview</b><br>
+<img width="340" src="https://github-readme-stats.vercel.app/api?username=hcmtech-ci&amp;show_icons=true&amp;bg_color=0b1220&amp;title_color=34d399&amp;icon_color=22d3ee&amp;text_color=cbd5e1&amp;border_color=243447&amp;rank_icon=github" alt="Public GitHub statistics">
+</td>
+<td width="50%" align="center" valign="top">
+<b>02 · Language allocation</b><br>
+<img width="340" src="./assets/languages.svg" alt="Combined public and private language statistics">
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<b>03 · Contribution streak</b><br>
+<img width="380" src="https://streak-stats.demolab.com?user=hcmtech-ci&amp;background=0b1220&amp;border=243447&amp;ring=34d399&amp;fire=34d399&amp;currStreakLabel=22d3ee&amp;sideNums=f1f5f9&amp;currStreakNum=f1f5f9&amp;sideLabels=94a3b8&amp;dates=94a3b8" alt="Contribution streak">
+</td>
+</tr>
+</table>
 
 </div>
 
 ## 📈 Contribution Activity
 
-**DEVELOPMENT TERMINAL / PUBLIC GITHUB ACTIVITY**
-
 <div align="center">
 
-<img width="640" src="https://github-readme-activity-graph.vercel.app/graph?username=hcmtech-ci&amp;bg_color=0b1220&amp;color=94a3b8&amp;line=34d399&amp;point=22d3ee&amp;area=true&amp;hide_border=true" alt="Daily contribution trend line and area chart">
+**Daily trend · Public activity**
 
-<img width="420" src="https://streak-stats.demolab.com?user=hcmtech-ci&amp;background=0b1220&amp;border=243447&amp;ring=34d399&amp;fire=34d399&amp;currStreakLabel=22d3ee&amp;sideNums=f1f5f9&amp;currStreakNum=f1f5f9&amp;sideLabels=94a3b8&amp;dates=94a3b8" alt="Total contributions, current streak and longest streak">
+<img width="680" src="https://github-readme-activity-graph.vercel.app/graph?username=hcmtech-ci&amp;bg_color=0b1220&amp;color=94a3b8&amp;line=34d399&amp;point=22d3ee&amp;area=true&amp;hide_border=true" alt="Daily contribution trend">
 
-</div>
+**Annual activity · Heatmap**
 
-### ▦ Annual activity heatmap
+<img width="680" src="https://ghchart.rshah.org/10b981/hcmtech-ci" alt="Annual contribution calendar">
 
-<div align="center">
-
-<img width="98%" src="https://ghchart.rshah.org/10b981/hcmtech-ci" alt="GitHub contribution calendar">
-
-[View official GitHub activity](https://github.com/hcmtech-ci#year-list)
+[View official contribution history ↗](https://github.com/hcmtech-ci#year-list)
 
 </div>
 
 <details>
-<summary>📌 Data sources & chart interpretation</summary>
+<summary>ⓘ Statistics sources and privacy</summary>
 
-| Indicator | Meaning |
-| :--- | :--- |
-| Trend line | Daily contribution counts |
-| Green area | Contribution activity, not financial returns |
-| Streak cards | Total contributions and consecutive active days |
-| Heatmap | Contribution intensity by date |
-| Donut chart | Combined public and accessible private owned non-fork repository language distribution |
-
-The language chart is generated by GitHub Actions every six hours from aggregate language bytes in accessible owned non-fork repositories. Other charts use external services and may be cached or temporarily unavailable. No financial prices, simulated returns or invented historical metrics are used. Local-only code and inaccessible repositories are not represented.
+Language allocation is refreshed by GitHub Actions every six hours using aggregate language bytes from accessible public and private repositories owned by HCM, excluding forks. Local-only code is excluded. No private repository names, source code or tokens are published. Other cards use external public-data services and may be cached or unavailable. Charts show development activity, not financial prices.
 
 </details>
 
@@ -103,7 +105,7 @@ The language chart is generated by GitHub Actions every six hours from aggregate
 
 <div align="center">
 
-<a href="https://github.com/hcmtech-ci/telegram_bot"><img src="https://raw.githubusercontent.com/hcmtech-ci/telegram_bot/main/assets/branding/hcm-banner.svg" width="90%" alt="HCM VPN Management Platform"></a>
+<a href="https://github.com/hcmtech-ci/telegram_bot"><img src="https://raw.githubusercontent.com/hcmtech-ci/telegram_bot/main/assets/branding/hcm-banner.svg" width="640" alt="HCM VPN Management Platform"></a>
 
 ![Development](https://img.shields.io/badge/Status-In%20Development-0891b2?style=flat-square)
 ![Stars](https://img.shields.io/github/stars/hcmtech-ci/telegram_bot?style=flat-square&color=22d3ee)
